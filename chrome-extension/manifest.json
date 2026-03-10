@@ -1,0 +1,16 @@
+
+{
+    "manifest_version": 3,
+    "name": "YouTube MP3 Downloader",
+    "version": "1.0",
+    "description": "Downloads MP3 from YouTube videos.",
+    "permissions": [
+        "activeTab"
+    ],
+    "host_permissions": [
+        "http://localhost:3000/"
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    }
+}
